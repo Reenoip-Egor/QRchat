@@ -75,8 +75,11 @@ Minimum Android version: **8.0 (API 26)**; compile and target SDK: 37. Set in `a
 ## What is (and is not) in the repository
 In the repository: source code, resources, Gradle files, documentation. **Not** stored: personal Android Studio settings, build folders, ready APK/AAB files, signing keys and any passwords (see `.gitignore`).
 
+## Developers
+See [CONTRIBUTORS.md](../../CONTRIBUTORS.md). Contributors add their own names there.
+
 ## Contributing
 Before sending a Pull Request read [CONTRIBUTING.md](CONTRIBUTING.md): it sets out the terms for transferring rights to the code you contribute.
 
 ## License
-Rights to the code belong to the project owner. Usage terms will be given in the `LICENSE` file.
+All rights reserved. Rights to the code belong to the project owner; see the [LICENSE](../../LICENSE) file. Contributions are accepted on the terms of [CONTRIBUTING.md](CONTRIBUTING.md).
