@@ -5,6 +5,9 @@
 Android P2P messenger without a server: meet by QR code, then chat directly phone to phone (WebRTC).
 P2P-мессенджер для Android без сервера: знакомство по QR-коду, дальше общение напрямую между телефонами (WebRTC).
 
+> 🌱 **This is my first project.** I am learning as I go, so there may be mistakes and rough edges. Feedback and ideas are welcome.
+> 🌱 **Это мой первый проект.** Я учусь по ходу работы, поэтому возможны ошибки и недочёты. Отзывы и идеи приветствуются.
+
 ## Documentation / Документация
 
 | | 🇬🇧 English | 🇷🇺 Русский |

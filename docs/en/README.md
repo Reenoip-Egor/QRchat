@@ -8,6 +8,9 @@ An Android messenger that works **without its own server**. You meet a person by
 
 > Status: work in progress. This repository contains the Android app. Contribution terms are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## A note from the author
+QRchat is **my first project**. I am learning as I go, so you may find mistakes, rough edges and unusual solutions in the code. Feedback, bug reports and ideas are very welcome — please be kind.
+
 ## Features
 - Connect with a QR code (camera) or a text code — no registration, no accounts
 - Text formatting: hidden text (spoiler), bold, italic, monospace, strikethrough, underline, quote, link, colour

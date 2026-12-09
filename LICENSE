@@ -7,6 +7,21 @@ In case of any discrepancy, the Russian text prevails.
 При любых расхождениях приоритет имеет русский текст.
 
 ================================================================================
+КРАТКО / IN SHORT
+================================================================================
+РУС: 1) Код можно смотреть. 2) Изменять его можно, но только для того, чтобы
+     прислать изменения Владельцу через Pull Request. 3) Присылая изменения, вы
+     безвозмездно передаёте Владельцу права на них, а ваш никнейм (вы вписываете
+     его сами в CONTRIBUTORS.md) попадает в список разработчиков. 4) Всё
+     остальное без письменного разрешения Владельца запрещено.
+ENG: 1) You may view the code. 2) You may modify it, but only in order to send
+     the changes to the Owner through a Pull Request. 3) By sending changes you
+     transfer the rights to them to the Owner free of charge, and your nickname
+     (which you add yourself to CONTRIBUTORS.md) goes into the list of
+     developers. 4) Everything else is forbidden without the Owner's written
+     permission.
+
+================================================================================
 РУССКИЙ (оригинал)
 ================================================================================
 
@@ -19,9 +34,13 @@ In case of any discrepancy, the Russian text prevails.
 
 2. Что разрешено без отдельного разрешения.
    (а) Просматривать исходный код.
-   (б) Создавать копию (форк) репозитория на GitHub и вносить в ней изменения
-       исключительно для того, чтобы предложить их Владельцу через Pull Request
-       на условиях пункта 3.
+   (б) Создавать копию (форк) репозитория на GitHub и изменять код в этой
+       копии, но исключительно для того, чтобы предложить изменения Владельцу
+       через Pull Request. Предлагая изменения, вы принимаете условия пункта 3:
+       безвозмездно передаёте Владельцу права на внесённые изменения, а ваш
+       никнейм вносится в список разработчиков (вы вписываете его сами).
+   Изменять код для любых иных целей (использование, распространение, публикация
+   собственных версий, продажа) без письменного разрешения Владельца нельзя.
    Никаких иных прав настоящая лицензия не предоставляет.
 
 3. Вклад участников.
@@ -70,9 +89,14 @@ ENGLISH (translation)
 
 2. What is allowed without separate permission.
    (a) Viewing the source code.
-   (b) Creating a copy (fork) of the repository on GitHub and making changes in
-       it solely in order to propose them to the Owner through a Pull Request on
-       the terms of section 3.
+   (b) Creating a copy (fork) of the repository on GitHub and modifying the code
+       in that copy, but solely in order to propose the changes to the Owner
+       through a Pull Request. By proposing changes you accept section 3: you
+       transfer the rights to the contributed changes to the Owner free of
+       charge, and your nickname is added to the list of developers (you write
+       it yourself).
+   Modifying the code for any other purpose (use, distribution, publishing your
+   own versions, sale) is not allowed without the Owner's written permission.
    This license grants no other rights.
 
 3. Contributions.
